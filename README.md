@@ -1,9 +1,13 @@
 <!-- ============ HEADER ============ -->
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=100000&color=8AA4C8&center=true&vCenter=true&width=300&height=30&lines=HELLO,+I'M" alt="Hello, I'm"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:2d1b69,100:0d1117&height=70" alt=""/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:2d1b69,100:0d1117&height=180&text=LAKSHMANDEV%20VK&fontSize=54&fontColor=8BD3FF&fontAlignY=42&desc=Building%20ideas%20into%20software.%20Turning%20software%20into%20impact.&descSize=16&descColor=C9D6E8&descAlignY=68&animation=fadeIn" alt="Lakshmandev VK"/>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=400&size=14&duration=2500&pause=100000&color=8AA4C8&center=true&vCenter=true&width=300&height=30&lines=HELLO,+I'M" alt="Hello, I'm"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=800&size=46&duration=2500&pause=100000&color=8BD3FF&center=true&vCenter=true&width=760&height=70&lines=LAKSHMANDEV+VK" alt="Lakshmandev VK"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=400&size=16&duration=3000&pause=100000&color=C9D6E8&center=true&vCenter=true&width=700&height=30&lines=Building+ideas+into+software.+Turning+software+into+impact." alt="Tagline"/>
 
 <a href="https://github.com/LakshmanDev12">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=640&lines=Full-Stack+%7C+AI+%7C+Mobile+%7C+AR;B.Tech+IT+%40+PSG+College+of+Technology;I+don't+just+learn+tech.+I+ship+with+it." alt="Typing SVG"/>
