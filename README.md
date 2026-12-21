@@ -1,7 +1,9 @@
 <!-- ============ HEADER ============ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Lakshmandev%20VK&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Building%20ideas%20into%20software.%20Turning%20software%20into%20impact.&descSize=16&descAlignY=60" alt="Header"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2500&pause=100000&color=8AA4C8&center=true&vCenter=true&width=300&height=30&lines=HELLO,+I'M" alt="Hello, I'm"/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:2d1b69,100:0d1117&height=180&text=LAKSHMANDEV%20VK&fontSize=54&fontColor=8BD3FF&fontAlignY=42&desc=Building%20ideas%20into%20software.%20Turning%20software%20into%20impact.&descSize=16&descColor=C9D6E8&descAlignY=68&animation=fadeIn" alt="Lakshmandev VK"/>
 
 <a href="https://github.com/LakshmanDev12">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=640&lines=Full-Stack+%7C+AI+%7C+Mobile+%7C+AR;B.Tech+IT+%40+PSG+College+of+Technology;I+don't+just+learn+tech.+I+ship+with+it." alt="Typing SVG"/>
@@ -40,72 +42,102 @@ flowchart LR
 <table>
   <tr>
     <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/AI_%C2%B7_MEDIA_AUTOMATION-0f2027?style=flat-square&labelColor=0f2027&color=36BCF7"/>
       <h3>🎬 AI Video Generation Engine</h3>
-      Turns scripts and audio into narrated videos with automated B-roll selection, subtitles, and rendering.
-      <br/><br/>
+      <p>Turns scripts and audio into narrated videos with automated B-roll selection, subtitles, and rendering.</p>
+      <ul>
+        <li>Script and audio to narrated video</li>
+        <li>Automated B-roll selection</li>
+        <li>Subtitle generation and final rendering</li>
+      </ul>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
       <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
       <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
       <img src="https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white"/>
       <br/><br/>
-      <a href="https://incubrix-video-broll-engine.vercel.app/">✨ Live Demo →</a>
+      <a href="https://incubrix-video-broll-engine.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-36BCF7?style=for-the-badge&logo=vercel&logoColor=white"/></a>
     </td>
     <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/ANALYTICS_%C2%B7_SEARCH_VISIBILITY-0f2027?style=flat-square&labelColor=0f2027&color=36BCF7"/>
       <h3>🔎 Visibility Intelligence</h3>
-      A dashboard for AEO, SEO, and GEO analytics, technical audits, evidence tracking, and content optimization.
-      <br/><br/>
+      <p>A dashboard for AEO, SEO, and GEO analytics, technical audits, evidence tracking, and content optimization.</p>
+      <ul>
+        <li>AEO, SEO, and GEO analytics in one view</li>
+        <li>Technical audits with evidence tracking</li>
+        <li>Content optimization insights</li>
+      </ul>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
       <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
       <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
       <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"/>
       <br/><br/>
-      <a href="https://visibility-dashboard.onrender.com/">📊 Open Dashboard →</a>
+      <a href="https://visibility-dashboard.onrender.com/"><img src="https://img.shields.io/badge/Open_Dashboard-36BCF7?style=for-the-badge&logo=render&logoColor=white"/></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/SECURITY_%C2%B7_AI_GOVERNANCE-0f2027?style=flat-square&labelColor=0f2027&color=36BCF7"/>
       <h3>🔐 AIMS: AI Agent Identity Management</h3>
-      Authentication, scoped authorization, credential lifecycle management, and governance for AI agents.
-      <br/><br/>
+      <p>Authentication, scoped authorization, credential lifecycle management, and governance for AI agents.</p>
+      <ul>
+        <li>Authentication and scoped authorization</li>
+        <li>Credential lifecycle management</li>
+        <li>Governance controls for AI agents</li>
+      </ul>
       <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
       <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
       <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white"/>
       <br/><br/>
-      <a href="https://github.com/LakshmanDev12/AIMS---Vk">🔗 View Repository →</a>
+      <a href="https://github.com/LakshmanDev12/AIMS---Vk"><img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
     </td>
     <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/AR_%C2%B7_3D_EXPERIENCES-0f2027?style=flat-square&labelColor=0f2027&color=36BCF7"/>
       <h3>🥽 Augmented Reality Experiences</h3>
-      Interactive 3D experiences that connect real-world image markers with virtual models.
-      <br/><br/>
+      <p>Interactive 3D experiences that connect real-world image markers with virtual models.</p>
+      <ul>
+        <li>Image-marker based AR tracking</li>
+        <li>Interactive 3D models</li>
+        <li>Built with Unity and ARCore</li>
+      </ul>
       <img src="https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white"/>
       <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white"/>
       <img src="https://img.shields.io/badge/ARCore-4285F4?style=flat-square&logo=google&logoColor=white"/>
       <img src="https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white"/>
       <br/><br/>
-      <a href="https://github.com/LakshmanDev12/ALL-AR_Things">🔗 View Repository →</a>
+      <a href="https://github.com/LakshmanDev12/ALL-AR_Things"><img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/MOBILE_%C2%B7_PERSONAL_SAFETY-0f2027?style=flat-square&labelColor=0f2027&color=36BCF7"/>
       <h3>📍 Sentriq: Personal Safety</h3>
-      Mobile safety concepts with live location sharing, trusted guardians, geofencing, and SOS alerts.
-      <br/><br/>
+      <p>Mobile safety concepts with live location sharing, trusted guardians, geofencing, and SOS alerts.</p>
+      <ul>
+        <li>Live location sharing</li>
+        <li>Trusted guardians</li>
+        <li>Geofencing and SOS alerts</li>
+      </ul>
       <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
       <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white"/>
       <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white"/>
       <br/><br/>
-      <a href="https://github.com/LakshmanDev12/Sentriq-by-Vk">🔗 View Repository →</a>
+      <a href="https://github.com/LakshmanDev12/Sentriq-by-Vk"><img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
     </td>
     <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/MOBILE_%C2%B7_ANDROID-0f2027?style=flat-square&labelColor=0f2027&color=36BCF7"/>
       <h3>📱 Android Apps</h3>
-      Mobile applications with Firebase integration, role-based access, scheduled reminders, and notifications.
-      <br/><br/>
+      <p>Mobile applications with Firebase integration, role-based access, scheduled reminders, and notifications.</p>
+      <ul>
+        <li>Firebase integration</li>
+        <li>Role-based access</li>
+        <li>Scheduled reminders and notifications</li>
+      </ul>
       <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white"/>
       <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white"/>
       <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black"/>
       <br/><br/>
-      <a href="https://github.com/LakshmanDev12?tab=repositories">🔗 Browse Repositories →</a>
+      <a href="https://github.com/LakshmanDev12?tab=repositories"><img src="https://img.shields.io/badge/Browse_Repositories-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
     </td>
   </tr>
 </table>
